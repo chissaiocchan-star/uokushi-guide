@@ -132,6 +132,7 @@ var d=new Date();d.setDate(d.getDate()+1);f.date.min=d.toISOString().slice(0,10)
 var C={"ぶりしゃぶコース":"お造り5種盛り・魚串・揚げ物・ぶりしゃぶ。〆に五島うどん、または三輪そうめんのにゅうめん。","贅沢逸品コース":"お造り5種盛り・焼き串5種盛り・揚げ物と逸品数種類。〆に鯛出汁の五島うどん、または三輪そうめんのにゅうめん。","高級魚をいれたしゃぶしゃぶコース":"お造り5種盛り・魚串・揚げ物・しゃぶしゃぶ。〆に鯛出汁の五島うどん、または三輪そうめんのにゅうめん。（季節により変わります）","鯛出汁の出汁しゃぶプラン":"7品／鯛の骨からとった出汁でしゃぶしゃぶ。〆に雑炊、鯛出汁の五島うどん、または三輪そうめんのにゅうめん。","ぶりのせいろ蒸しを入れたコース":"9品／付き出し・お造り4種・魚串5種盛り・揚げ物・ぶりのせいろ蒸し。〆に鯛出汁の五島うどん、または三輪そうめんのにゅうめん。","焼き串、逸品を味わうコース":"7品／お造り・魚串・揚げ物・逸品。〆に鯛出汁の五島うどん、または三輪そうめんのにゅうめん。（季節により変わります）","忘年会・宴会":"ご予算・人数・入れたいお料理に合わせて、ご相談ください。","席のみ":"コースなしで、お席だけのご予約です。お料理は単品でご注文いただけます。"};
 function sd(){var v=f.course.value,t="";for(var k in C){if(v.indexOf(k)===0){t=C[k]}}document.getElementById("cdesc").textContent=t?"内容: "+t:""}
 f.course.addEventListener("change",sd);sd();
+var pp=new URLSearchParams(location.search).get("people");if(pp&&/^\d{1,2}$/.test(pp)){f.people.value=pp}
 f.addEventListener("submit",function(e){e.preventDefault();var b=f.querySelector("button");b.disabled=true;m.textContent="送信中…";
 var o={web_reserve:1,src:new URLSearchParams(location.search).get("src")||""};new FormData(f).forEach(function(v,k){o[k]=v});
 fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify(o)}).then(function(r){return r.json()}).then(function(j){
