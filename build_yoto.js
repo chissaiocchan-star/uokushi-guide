@@ -50,6 +50,7 @@ ${faqHtml}
 <p><a href="./">魚串BARの案内ページ（トップ）</a>｜<a href="bonenkai.html">忘年会・貸切</a>｜<a href="hitori.html">一人飲み・2軒目</a>｜<a href="niigata.html">新潟・糸魚川の魚と鯛出汁</a></p>
 <footer>運営：魚串BAR（${M.shop.name}／${M.shop.kana}）店主 下高。このページの内容は、店主がお店の最新の情報に合わせて更新しています。</footer>
 </main>
+<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="${file.replace(".html","")}";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
 </body>
 </html>
 `;
