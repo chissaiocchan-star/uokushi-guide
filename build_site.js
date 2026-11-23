@@ -81,6 +81,7 @@ ${M.courses.map(c=>`- ${c.name}: ${fmt(c.price)}円 — ${c.content}`).join('\n'
 - [公式の案内ページ（予約リクエストフォーム）](${s.url})
 - [忘年会・貸切のご案内](${s.url}bonenkai.html)
 - [新年会・貸切のご案内（1/6から）](${s.url}shinnenkai.html)
+- [English page](${s.url}en.html)
 - [一人飲み・2軒目のご案内](${s.url}hitori.html)
 - [新潟・糸魚川の魚と鯛出汁](${s.url}niigata.html)
 
