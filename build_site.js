@@ -95,5 +95,21 @@ ${M.courses.map(c=>`- ${c.name}: ${fmt(c.price)}円 — ${c.content}`).join('\n'
   require('child_process').execSync('node build_bonenkai.js',{stdio:'inherit'});
   require('child_process').execSync('node build_shinnenkai.js',{stdio:'inherit'});
   require('child_process').execSync('node build_yoto.js',{stdio:'inherit'});
+  addNotice();
   console.log('apply 完了: index.html / llms.txt / bonenkai.html');
+}
+
+// 臨時のお知らせ（master.json の notice）を全ページの見出しの下と llms.txt に入れる。期日を過ぎると画面では自動で消える。終わったら notice を消して --apply
+function addNotice(){
+  const N=M.notice;
+  for(const f of ['index.html','bonenkai.html','hitori.html','niigata.html','shinnenkai.html','en.html']){
+    let t=fs.readFileSync(f,'utf8').replace(/\n?<p id="notice"[\s\S]*?<\/script>/g,'');
+    if(N){const text=f==='en.html'?N.en:N.ja;
+      t=t.replace('</h1>',()=>`</h1>
+<p id="notice" style="border:2px solid var(--accent,#9b2d20);border-radius:10px;padding:10px 14px;font-weight:700">${text}</p><script>if(Date.now()>Date.parse("${N.date}T23:59:59+09:00"))document.getElementById("notice").remove()</script>`);}
+    if(f==='index.html'){t=t.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,(m,a,j,c)=>{const ld=JSON.parse(j);if(N)ld.specialOpeningHoursSpecification=[{'@type':'OpeningHoursSpecification',validFrom:N.date,validThrough:N.date,opens:N.opens,closes:N.closes}];else delete ld.specialOpeningHoursSpecification;return a+JSON.stringify(ld)+c});}
+    fs.writeFileSync(f,t);
+  }
+  if(N)fs.writeFileSync('llms.txt',fs.readFileSync('llms.txt','utf8').replace(/(- 定休日: [^\n]*\n)/,`$1- 臨時のお知らせ: ${N.ja}
+`));
 }
