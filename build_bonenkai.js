@@ -29,7 +29,7 @@ const page=`<!doctype html>
 <h1>なんば・心斎橋の忘年会<br>9〜13名様は、お店まるごと貸切／全席喫煙可</h1>
 <p class="lead">新潟糸魚川直送　鯛出汁と魚串の海鮮居酒屋　魚串BAR（サカナクシバル）の、忘年会・ご宴会のご案内です。</p>
 <div style="border:2px solid #0b5e7a;border-radius:10px;padding:14px;margin:14px 0;text-align:center"><p style="margin:0 0 8px;font-weight:700">幹事さんへ：9〜13名様は貸切にできます。日程の空きは、フォームか電話でお知らせください。</p><p style="margin:0 0 10px">ご希望の日・人数・コースを送るだけです（確定は、折り返しのご連絡後です）。</p><a href="./?src=bonenkai&people=9#reserve" style="display:inline-block;background:#0b5e7a;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700">忘年会の予約リクエストを送る</a></div>
-<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./?src=bonenkai&people=9#reserve">ネットで予約リクエスト</a></p>
+<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./?src=bonenkai&people=9#reserve">ネットで予約リクエスト</a><a class="line" href="https://line.me/R/oaMessage/@687bfdzw/?%E4%BA%88%E7%B4%84">💬 LINEで予約</a></p>
 <ul class="chips"><li>9〜13名様は貸切</li><li>全席喫煙可</li><li>90分飲み放題付き（日本酒・地酒も）</li><li>4,950円〜7,150円（税込）</li><li>5名様以上は囲み席（最大13名様）</li></ul>
 
 <h2>「個室」はありませんが、貸切にできます</h2>
@@ -58,11 +58,11 @@ ${faqHtml}
 <p>実際にご来店いただいたお客様の口コミは、Googleマップでご覧いただけます。</p>
 <p><a href="${GMAP}" rel="noopener">Googleマップで、魚串BARの口コミを見る</a></p>
 
-<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./?src=bonenkai&people=9#reserve">ネットで予約リクエスト</a></p>
+<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./?src=bonenkai&people=9#reserve">ネットで予約リクエスト</a><a class="line" href="https://line.me/R/oaMessage/@687bfdzw/?%E4%BA%88%E7%B4%84">💬 LINEで予約</a></p>
 <p><a href="./">魚串BARの案内ページ（トップ）</a>｜<a href="bonenkai.html">忘年会・貸切</a>｜<a href="shinnenkai.html">新年会・貸切</a>｜<a href="hitori.html">一人飲み・2軒目</a>｜<a href="niigata.html">新潟・糸魚川の魚と鯛出汁</a>｜<a href="https://tabelog.com/osaka/A2701/A270202/27087494/">食べログ</a>｜<a href="https://retty.me/area/PRE27/ARE94/SUB9401/100001360615/">Retty</a></p>
 <footer>運営：魚串BAR（新潟糸魚川直送　鯛出汁と魚串の海鮮居酒屋　魚串BAR／サカナクシバル）店主 下高。このページの内容は、店主がお店の最新の情報に合わせて更新しています。</footer>
 </main>
-<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="bonenkai";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
+<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="bonenkai";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("line.me")>-1){t("line")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
 </body>
 </html>
 `;

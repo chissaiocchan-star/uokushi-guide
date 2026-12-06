@@ -13,7 +13,7 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 "Hiragino Sans","Yu Gothic",system-ui,sans-serif}
 main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
 h1{font-size:1.5rem;line-height:1.4;margin:0 0 8px}
-.tel{display:flex;gap:10px;margin:14px 0 20px}.tel a{flex:1;text-align:center;padding:12px 8px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}.tel .call{background:var(--accent);color:#fff}.tel{flex-wrap:wrap}.tel a{min-width:30%}.tel .form,.tel .retty{color:var(--accent)}
+.tel{display:flex;gap:10px;margin:14px 0 20px}.tel a{flex:1;text-align:center;padding:12px 8px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}.tel .call{background:var(--accent);color:#fff}.tel{flex-wrap:wrap}.tel a{min-width:30%}.tel .form,.tel .retty,.tel .line{color:var(--accent)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 16px}.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.9rem}
 .steps{padding-left:1.4em}.steps li{margin:6px 0}
 h2{font-size:1.15rem;margin:36px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
@@ -39,7 +39,7 @@ footer{margin-top:40px;color:var(--sub);font-size:.85rem}
 <h1>なんば・心斎橋で一人飲み・2軒目<br>魚串は1本から、お一人様歓迎</h1>
 <p id="notice" style="border:2px solid var(--accent,#9b2d20);border-radius:10px;padding:10px 14px;font-weight:700">12/27(日)は特別に営業します（18:00〜24:00）。</p><script>if(Date.now()>Date.parse("2026-12-27T23:59:59+09:00"))document.getElementById("notice").remove()</script>
 <p class="lead">新潟糸魚川直送　鯛出汁と魚串の海鮮居酒屋　魚串BAR（サカナクシバル）の、お一人様・2軒目のご利用のご案内です。</p>
-<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./#reserve">ネットで予約リクエスト</a></p>
+<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./#reserve">ネットで予約リクエスト</a><a class="line" href="https://line.me/R/oaMessage/@687bfdzw/?%E4%BA%88%E7%B4%84">💬 LINEで予約</a></p>
 <ul class="chips"><li>お一人様歓迎</li><li>魚串は1本から</li><li>カウンター7席</li><li>全席喫煙可</li><li>18:00〜24:00（金・土は翌1:00）</li></ul>
 <h2>こんな使い方ができます</h2>
 <div class="card"><dl>
@@ -69,10 +69,10 @@ footer{margin-top:40px;color:var(--sub);font-size:.85rem}
 <dt>場所</dt><dd>大阪市中央区心斎橋筋2-3-5 日宝ファインプラザ1F<br>なんば駅 徒歩4分／心斎橋駅 徒歩6分</dd>
 <dt>喫煙</dt><dd>全席喫煙可（禁煙席なし）。20歳未満の方はご入店いただけません。</dd>
 </dl></div>
-<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./#reserve">ネットで予約リクエスト</a></p>
+<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 090-6530-7591</a><a class="form" href="./#reserve">ネットで予約リクエスト</a><a class="line" href="https://line.me/R/oaMessage/@687bfdzw/?%E4%BA%88%E7%B4%84">💬 LINEで予約</a></p>
 <p><a href="./">魚串BARの案内ページ（トップ）</a>｜<a href="bonenkai.html">忘年会・貸切</a>｜<a href="shinnenkai.html">新年会・貸切</a>｜<a href="hitori.html">一人飲み・2軒目</a>｜<a href="niigata.html">新潟・糸魚川の魚と鯛出汁</a></p>
 <footer>運営：魚串BAR（新潟糸魚川直送　鯛出汁と魚串の海鮮居酒屋　魚串BAR／サカナクシバル）店主 下高。このページの内容は、店主がお店の最新の情報に合わせて更新しています。</footer>
 </main>
-<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="hitori";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
+<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="hitori";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("line.me")>-1){t("line")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
 </body>
 </html>

@@ -30,7 +30,7 @@ function page({file,title,desc,h1,lead,chips,body,qs,imgs}){
 <p class="back"><a href="./">← 魚串BARの案内ページ（トップ）</a></p>
 <h1>${h1}</h1>
 <p class="lead">${lead}</p>
-<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 ${M.shop.tel}</a><a class="form" href="./#reserve">ネットで予約リクエスト</a></p>
+<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 ${M.shop.tel}</a><a class="form" href="./#reserve">ネットで予約リクエスト</a><a class="line" href="https://line.me/R/oaMessage/@687bfdzw/?%E4%BA%88%E7%B4%84">💬 LINEで予約</a></p>
 <ul class="chips">${chips.map(c=>`<li>${c}</li>`).join('')}</ul>
 ${body}
 ${imgHtml?`<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0">${imgHtml}</div>`:''}
@@ -46,11 +46,11 @@ ${faqHtml}
 <dt>場所</dt><dd>${M.shop.address}<br>${M.shop.station}</dd>
 <dt>喫煙</dt><dd>${M.shop.smoking}</dd>
 </dl></div>
-<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 ${M.shop.tel}</a><a class="form" href="./#reserve">ネットで予約リクエスト</a></p>
+<p class="tel"><a class="call" href="tel:+819065307591">📞 電話で予約 ${M.shop.tel}</a><a class="form" href="./#reserve">ネットで予約リクエスト</a><a class="line" href="https://line.me/R/oaMessage/@687bfdzw/?%E4%BA%88%E7%B4%84">💬 LINEで予約</a></p>
 <p><a href="./">魚串BARの案内ページ（トップ）</a>｜<a href="bonenkai.html">忘年会・貸切</a>｜<a href="shinnenkai.html">新年会・貸切</a>｜<a href="hitori.html">一人飲み・2軒目</a>｜<a href="niigata.html">新潟・糸魚川の魚と鯛出汁</a></p>
 <footer>運営：魚串BAR（${M.shop.name}／${M.shop.kana}）店主 下高。このページの内容は、店主がお店の最新の情報に合わせて更新しています。</footer>
 </main>
-<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="${file.replace(".html","")}";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
+<script>/* 閲覧とボタン押下の計測（個人情報・Cookieなし）2026-11-23 */(function(){var U="https://script.google.com/macros/s/AKfycbzwOrmQYyvTBEWDx_lvohvKEbrTwrjUKESbIUOj2nh_6VrBckz63sAJl-sNwAo5pfQ_/exec",P="${file.replace(".html","")}";function t(ev){try{navigator.sendBeacon(U,JSON.stringify({web_track:1,ev:ev,page:P,src:new URLSearchParams(location.search).get("src")||""}))}catch(e){}}t("view");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("tel:")===0){t("tel")}else if(h.indexOf("line.me")>-1){t("line")}else if(h.indexOf("retty")>-1){t("retty")}else if(h.indexOf("#reserve")>-1){t("form_open")}})})();</script>
 </body>
 </html>
 `;
