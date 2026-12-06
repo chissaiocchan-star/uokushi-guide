@@ -42,6 +42,8 @@ const page = `<!doctype html>
 <link rel="canonical" href="${URL}en.html">
 <link rel="alternate" hreflang="ja" href="${URL}">
 <link rel="alternate" hreflang="en" href="${URL}en.html">
+<link rel="alternate" hreflang="ko" href="${URL}ko.html">
+<link rel="alternate" hreflang="zh-Hant" href="${URL}zh.html">
 <style>${css}
 .back{font-size:.9rem;margin:0 0 12px}.vo{font-size:.9rem;color:var(--sub)}
 </style>
@@ -50,7 +52,7 @@ const page = `<!doctype html>
 </head>
 <body>
 <main>
-<p class="back"><a href="./">日本語のページ（Japanese）</a></p>
+<p class="back"><a href="./">日本語のページ（Japanese）</a> ・ <a href="ko.html">한국어</a> ・ <a href="zh.html">繁體中文</a></p>
 <h1>Uokushi BAR (魚串BAR)<br>Fish skewers and sea bream broth, in Namba / Shinsaibashi, Osaka</h1>
 <p class="lead">Uokushi BAR (pronounced "Sakana-kushi BAR") is a small izakaya with 15 seats. We serve fresh fish from Itoigawa in Niigata as sashimi and on skewers, and dishes made with sea bream broth.</p>
 <ul class="chips"><li>4 min walk from Namba Station</li><li>Solo guests welcome</li><li>Skewers from 1 piece</li><li>All seats smoking</li><li>Whole shop for 9-13 people</li></ul>
