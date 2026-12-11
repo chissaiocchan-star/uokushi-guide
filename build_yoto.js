@@ -95,7 +95,6 @@ page({file:'niigata.html',
 <figure style="margin:12px 0;text-align:center"><img src="img/chawan1.jpg" alt="鯛出汁の茶碗蒸し" width="900" height="1200" loading="lazy" style="max-width:62%;height:auto;border-radius:8px"><figcaption class="vo">鯛出汁の茶碗蒸し。</figcaption></figure>
 <figure style="margin:12px 0;text-align:center"><img src="img/mapomen1.jpg" alt="鯛出汁麻婆麺" width="900" height="1200" loading="lazy" style="max-width:62%;height:auto;border-radius:8px"><figcaption class="vo">鯛出汁麻婆麺。</figcaption></figure>
 <figure style="margin:12px 0;text-align:center"><img src="img/takimeshi1.jpg" alt="鯛の炊き込みご飯" width="900" height="1200" loading="lazy" style="max-width:62%;height:auto;border-radius:8px"><figcaption class="vo">鯛の炊き込みご飯。</figcaption></figure>
-<figure style="margin:12px 0;text-align:center"><img src="img/seiro1.jpg" alt="ぶりのせいろ蒸し" width="900" height="1200" loading="lazy" style="max-width:62%;height:auto;border-radius:8px"><figcaption class="vo">ぶりのせいろ蒸し（コースの一品です）。</figcaption></figure>
 <h2>お酒</h2>
 <p>日本酒・焼酎も取りそろえています。すべてのコースの90分飲み放題に、日本酒（地酒）も含まれます。</p>
 <figure style="margin:12px 0;text-align:center"><img src="img/sake1.jpg" alt="ある日の日本酒のボトル（入荷により変わります）" width="1000" height="750" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><figcaption class="vo">ある日の日本酒。入荷により変わります。</figcaption></figure>
